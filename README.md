@@ -2,7 +2,7 @@
 
 ## Overview
 
-This sample demonstrates the Syncfusion [Blazor Range Selector](https://www.syncfusion.com/blazor-components/blazor-range-selector) component in a hosted Blazor WebAssembly application. The implementation uses the `SfRangeNavigator` component to visualize stock price data and enable interactive date-range selection. Users can focus on a specific portion of a larger dataset by selecting a range directly within the navigator. The sample also illustrates tooltip configuration, area-series rendering, and customization of grid and tick lines.
+This sample demonstrates the Syncfusion [Blazor Range Selector](https://www.syncfusion.com/blazor-components/blazor-range-selector) component in a standalone Blazor WebAssembly application. The implementation uses the `SfRangeNavigator` component to visualize stock price data and enable interactive date-range selection. Users can focus on a specific portion of a larger dataset by selecting a range directly within the navigator. The sample also illustrates tooltip configuration, area-series rendering, and customization of grid and tick lines.
 
 ## Key Features
 
@@ -21,29 +21,24 @@ This sample demonstrates the Syncfusion [Blazor Range Selector](https://www.sync
 
 ## Prerequisites
 
-- [Visual Studio 2022](https://visualstudio.microsoft.com/vs/) or [Visual Studio Code](https://code.visualstudio.com/)
-- [.NET SDK](https://dotnet.microsoft.com/en-us/download/dotnet) compatible with the project's target framework
+- [.NET 10 SDK](https://dotnet.microsoft.com/en-us/download/dotnet/10.0)
+- [Visual Studio 2026](https://visualstudio.microsoft.com/downloads/), or [Visual Studio Code](https://code.visualstudio.com/) with the C# Dev Kit extension
 
 ## How to Run the Project
 
-**Visual Studio 2022**
+**Visual Studio 2026**
 
 1. Clone or download this repository.
-2. Open the `GettingStarted.sln` solution file.
+2. Open the `GettingStarted.csproj` project file.
 3. Restore NuGet packages.
-5. Build the solution.
-6. Run the application using `Ctrl+F5`.
+4. Build the project.
+5. Run the application using **Ctrl+F5**.
 
 **Visual Studio Code**
 
-1. Open the repository folder in Visual Studio Code.
-2. Open the integrated terminal.
-3. Navigate to the `Server` project directory:
-
-```bash
-cd Server 
-```
-
+1. Clone the repository.
+2. Open the repository folder in Visual Studio Code.
+3. Open the integrated terminal.
 4. Restore project dependencies:
 
 ```bash
@@ -60,15 +55,8 @@ dotnet run
 
 ## Project Structure
 
-- `GettingStarted.sln` — Visual Studio solution file containing the sample projects.
-
-- `Client/` — Contains the Blazor WebAssembly client application.
-
-- `Client/Pages/Index.razor` — Main sample page demonstrating notification badges integrated within a Syncfusion Toolbar.
-  
-- `Server/` — Hosts and serves the Blazor WebAssembly application.
-
-- `Shared/` — Contains shared models and resources used by both the Client and Server projects.
+- `GettingStarted.csproj` — Standalone Blazor WebAssembly project.
+- `Pages/Home.razor` — Main sample page demonstrating notification badges integrated within a Syncfusion Toolbar.
 
 ## Support and Feedback
 
